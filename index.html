@@ -1555,53 +1555,30 @@
         color: var(--suave);
         margin: 0;
       }
-      .link-btn {
-        background: none;
-        border: 0;
-        padding: 0;
-        font: inherit;
+      /* Rodapé: links dos cursos como botões discretos */
+      .rodape .linha1 {
+        align-items: center;
+      }
+      .rodape .btn-curso {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        padding: 0.5rem 1rem;
+        border: 1px solid rgba(255, 255, 255, 0.22);
+        border-radius: 12px;
+        background: rgba(255, 255, 255, 0.04);
         color: #e6eef5;
-        text-decoration: underline;
-        cursor: pointer;
+        font-family: var(--f-titulo);
+        font-weight: 700;
+        font-size: 0.92rem;
+        text-decoration: none;
+        transition:
+          background-color 0.15s,
+          border-color 0.15s;
       }
-      /* Política */
-      dialog {
-        border: 0;
-        border-radius: 20px;
-        padding: 0;
-        max-width: 640px;
-        width: calc(100% - 2rem);
-        box-shadow: 0 30px 80px rgba(0, 0, 0, 0.35);
-        color: var(--tinta);
-      }
-      dialog::backdrop {
-        background: rgba(14, 42, 68, 0.55);
-      }
-      .dlg {
-        padding: 1.6rem 1.4rem;
-        max-height: 80vh;
-        overflow: auto;
-        font-size: 0.97rem;
-      }
-      .dlg h2 {
-        font-size: 1.5rem;
-      }
-      .dlg h3 {
-        font-size: 1.05rem;
-        margin-top: 1.2rem;
-      }
-      .fechar {
-        position: sticky;
-        top: 0;
-        float: right;
-        background: var(--nevoa);
-        border: 0;
-        border-radius: 10px;
-        width: 44px;
-        height: 44px;
-        font-size: 1.5rem;
-        cursor: pointer;
-        color: var(--marinho);
+      .rodape .btn-curso:hover {
+        background: rgba(255, 255, 255, 0.1);
+        border-color: rgba(255, 255, 255, 0.45);
       }
 
       /* ===== Novo, só para o kit (usa apenas as variáveis existentes) ===== */
@@ -2115,37 +2092,7 @@
         </div>
       </section>
 
-      <!-- 2. PROBLEMA -->
-      <section class="sec" aria-labelledby="h-problema">
-        <div class="wrap">
-          <div class="center">
-            <span class="tag">Talvez você se reconheça aqui</span>
-            <h2 id="h-problema">
-              Aprender aos pedaços deixa lacunas no atendimento
-            </h2>
-          </div>
-          <ul class="dores">
-            <li>“Fiz um curso de ABA, mas não sei avaliar a criança.”</li>
-            <li>
-              “Aplico o <span class="nq">VB-MAPP</span>, mas travo na hora de
-              transformar o resultado em metas.”
-            </li>
-            <li>“Monto o plano sem saber se ele conversa com a avaliação.”</li>
-            <li>“Cada curso que encontro usa uma linguagem diferente.”</li>
-            <li>“Comprar formações separadas sai caro.”</li>
-            <li>
-              “Quero me sentir segura para conversar com a família e a escola.”
-            </li>
-          </ul>
-          <p class="virada">
-            Não falta esforço.<br /><span
-              >Falta enxergar o caminho inteiro, do começo ao fim.</span
-            >
-          </p>
-        </div>
-      </section>
-
-      <!-- 3. OS 3 CURSOS DO KIT -->
+      <!-- 2. OS 3 CURSOS DO KIT -->
       <section class="sec sec--nevoa" id="cursos" aria-labelledby="h-cursos">
         <div class="wrap">
           <div class="center">
@@ -2231,7 +2178,7 @@
         </div>
       </section>
 
-      <!-- 4. POR QUE LEVAR OS TRÊS JUNTOS -->
+      <!-- 3. POR QUE LEVAR OS TRÊS JUNTOS -->
       <section class="sec" aria-labelledby="h-juntos">
         <div class="wrap">
           <div class="center">
@@ -2282,7 +2229,7 @@
         </div>
       </section>
 
-      <!-- 5. TUDO O QUE ESTÁ INCLUÍDO -->
+      <!-- 4. TUDO O QUE ESTÁ INCLUÍDO -->
       <section
         class="sec sec--nevoa"
         id="conteudo-kit"
@@ -2558,7 +2505,7 @@
         </div>
       </section>
 
-      <!-- 6. FAÇA AS CONTAS -->
+      <!-- 5. FAÇA AS CONTAS -->
       <section class="sec" id="contas" aria-labelledby="h-contas">
         <div class="wrap">
           <div class="center">
@@ -2634,7 +2581,7 @@
         </div>
       </section>
 
-      <!-- 7. QUEM VAI TE ENSINAR -->
+      <!-- 6. QUEM VAI TE ENSINAR -->
       <section class="sec sec--menta" id="autora" aria-labelledby="h-autora">
         <div class="wrap autora">
           <div class="autora-fotos">
@@ -2708,7 +2655,7 @@
         </div>
       </section>
 
-      <!-- 8. OFERTA -->
+      <!-- 7. OFERTA -->
       <section class="sec oferta" id="oferta" aria-labelledby="h-oferta">
         <div class="wrap">
           <div class="center">
@@ -2897,7 +2844,7 @@
         </div>
       </section>
 
-      <!-- 9. FAQ -->
+      <!-- 8. FAQ -->
       <section class="sec" id="faq" aria-labelledby="h-faq">
         <div class="wrap">
           <div class="center">
@@ -3016,7 +2963,7 @@
         </div>
       </section>
 
-      <!-- 10. CTA FINAL -->
+      <!-- 9. CTA FINAL -->
       <section class="sec final" aria-labelledby="h-final">
         <div class="wrap">
           <h2 id="h-final">
@@ -3055,21 +3002,20 @@
       <div class="wrap">
         <div class="linha1">
           <strong style="color: #fff">Lapidar Educação</strong>
-          <a href="https://wa.me/5562992392616" target="_blank" rel="noopener"
-            >WhatsApp: (62) 99239-2616</a
-          >
-          <a href="https://descomplicaaba.com.br/" target="_blank" rel="noopener"
+          <a
+            class="btn-curso"
+            href="https://descomplicaaba.com.br/"
+            target="_blank"
+            rel="noopener"
             >Curso de ABA</a
           >
           <a
+            class="btn-curso"
             href="https://descomplicanvbmapp.com.br/"
             target="_blank"
             rel="noopener"
             >Curso de <span class="nq">VB-MAPP</span></a
           >
-          <button type="button" class="link-btn" id="abrir-politica">
-            Política de privacidade
-          </button>
         </div>
         <p>LAPIDAR CLÍNICA MULTIDISCIPLINAR · CNPJ 63.632.994/0001-89</p>
         <p>
@@ -3108,48 +3054,6 @@
         >Garantir os 3 cursos</a
       >
     </div>
-
-    <dialog id="politica" aria-labelledby="h-politica">
-      <div class="dlg">
-        <button
-          type="button"
-          class="fechar"
-          id="fechar-politica"
-          aria-label="Fechar"
-        >
-          ×
-        </button>
-        <h2 id="h-politica">Política de privacidade</h2>
-        <p>
-          A Lapidar Educação (LAPIDAR CLÍNICA MULTIDISCIPLINAR, CNPJ
-          63.632.994/0001-89) respeita a sua privacidade e segue a Lei Geral de
-          Proteção de Dados (Lei 13.709/2018).
-        </p>
-        <h3>Quais dados coletamos</h3>
-        <p>
-          Esta página não pede seus dados diretamente. Os dados da compra (nome,
-          e-mail, CPF e pagamento) são coletados e protegidos pela plataforma
-          Kiwify, conforme a política dela.
-        </p>
-        <h3>Cookies e ferramentas de medição</h3>
-        <p>
-          Podemos usar cookies e ferramentas como Google Analytics e Meta Pixel
-          para medir visitas e melhorar nossos anúncios. Você pode bloquear
-          cookies nas configurações do seu navegador.
-        </p>
-        <h3>Como usamos</h3>
-        <p>
-          Usamos as informações para liberar seu acesso, dar suporte, enviar
-          comunicações sobre o curso e melhorar nossos serviços. Não vendemos
-          seus dados.
-        </p>
-        <h3>Seus direitos</h3>
-        <p>
-          Você pode pedir acesso, correção ou exclusão dos seus dados a qualquer
-          momento pelo WhatsApp (62) 99239-2616.
-        </p>
-      </div>
-    </dialog>
 
     <script>
       (function () {
@@ -3203,25 +3107,6 @@
             io.observe(el);
           });
         }
-
-        // Política de privacidade
-        var dlg = d.getElementById("politica");
-        d.getElementById("abrir-politica").addEventListener(
-          "click",
-          function () {
-            if (dlg.showModal) dlg.showModal();
-            else dlg.setAttribute("open", "");
-          },
-        );
-        d.getElementById("fechar-politica").addEventListener(
-          "click",
-          function () {
-            dlg.close ? dlg.close() : dlg.removeAttribute("open");
-          },
-        );
-        dlg.addEventListener("click", function (e) {
-          if (e.target === dlg) dlg.close();
-        });
       })();
     </script>
   </body>
